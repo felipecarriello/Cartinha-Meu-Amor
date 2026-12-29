@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8e9e7">
+<title>Para minha vida ❤️</title>
+<style>
+:root{--rose:#b96e7c;--ink:#684b50;--paper:#fffaf5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:26px 18px 42px;display:grid;place-items:center;background:radial-gradient(circle at 15% 10%,#fff9f3,transparent 38%),linear-gradient(145deg,#f8eeee,#f0d9dc);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+main{width:min(100%,440px);text-align:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:2.8px;text-transform:uppercase;color:#a9787e;margin:8px 0 15px}
+h1{font-size:clamp(28px,8vw,38px);font-weight:normal;line-height:1.15;margin:0}
+.sub{font:14px/1.65 Arial,sans-serif;color:#92757a;max-width:310px;margin:13px auto 22px}
+.stage{height:245px;display:grid;place-items:center}
+.envelope{position:relative;width:min(320px,86vw);height:196px;cursor:pointer;filter:drop-shadow(0 16px 18px #8e5a6326);transition:transform .25s}
+.envelope:active{transform:scale(.98)}
+.back{position:absolute;inset:0;background:#d99da5;border-radius:8px}
+.paper{position:absolute;z-index:2;left:7%;width:86%;height:166px;bottom:8px;background:var(--paper);border-radius:5px;padding:22px 12px;transition:transform .9s cubic-bezier(.2,.75,.25,1)}
+.paper b{display:block;font-size:24px;font-weight:normal;color:#a65e6d;margin-top:12px}
+.paper small{font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#bd8790}
+.paper em{display:block;font:12px Arial,sans-serif;color:#9e8185;margin-top:8px;font-style:normal}
+.front{position:absolute;inset:0;z-index:3;border-radius:8px;background:#e8b8bd;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.flap{position:absolute;inset:0;z-index:4;border-radius:8px;background:#d28e99;clip-path:polygon(0 0,100% 0,50% 63%);transform-origin:top;transition:transform .7s}
+.seal{position:absolute;z-index:5;left:50%;top:53%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#b65e72;color:#fff;font-size:20px;box-shadow:0 3px 8px #84435335;transition:opacity .25s}
+.envelope.open .flap{transform:rotateX(180deg);z-index:1}
+.envelope.open .paper{transform:translateY(-112px);transition-delay:.35s}
+.envelope.open .seal{opacity:0}
+.hint{font:12px Arial,sans-serif;color:#9c747b}
+.letter{display:none;text-align:left;background:var(--paper);border:1px solid #efdadd;border-radius:13px;padding:27px 24px 25px;box-shadow:0 18px 45px #895b6520;animation:up .65s ease both}
+.letter.show{display:block}
+.letter .tiny{font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#bd8790}
+.letter h2{font-size:29px;font-weight:normal;color:#a65e6d;margin:14px 0 20px}
+.letter p{font-size:16px;line-height:1.82;margin:0 0 15px}
+.letter .sign{font-size:22px;line-height:1.5;color:#a65e6d;margin-top:22px}
+.foot{font:11px Arial,sans-serif;text-align:center;color:#b18b90;margin-top:18px}
+.again{display:none;margin:18px auto 0;border:0;background:none;color:#9d6872;text-decoration:underline;font:12px Arial,sans-serif;cursor:pointer}
+.heart{position:fixed;bottom:-20px;animation:rise 3.5s ease-out forwards;pointer-events:none}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rise{0%{opacity:0;transform:translateY(0) scale(.8)}15%{opacity:.8}100%{opacity:0;transform:translateY(-105vh) rotate(20deg) scale(1.2)}}
+@media(max-height:700px){body{place-items:start center}.stage{height:220px}main{margin:auto}}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Um carinho em forma de surpresa</div>
+  <h1>Pra você, meu amor. ❤️</h1>
+  <p class="sub">Só queria deixar um pedacinho do meu amor pertinho de você.</p>
+  <div class="stage" id="stage">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir a cartinha">
+      <div class="back"></div>
+      <div class="paper"><small>Com amor, pra você</small><b>Minha vida</b><em>Tem algo que eu queria te dizer…</em></div>
+      <div class="front"></div><div class="flap"></div><div class="seal">♥</div>
+    </div>
+  </div>
+  <div class="hint" id="hint">Toque no envelope para abrir</div>
+  <article class="letter" id="letter">
+    <div class="tiny">Um lembrete cheio de carinho</div>
+    <h2>Minha vida, ❤️</h2>
+    <p>Queria muito estar aí pertinho de você agora. Te receber com um abraço bem apertado, encher seu rosto de beijinhos, fazer carinho no seu cabelo e ficar juntinho, só aproveitando a sua companhia.</p>
+    <p>Se eu pudesse, cuidaria de cada detalhe para você se sentir a princesa que merece ser. Te mimaria, faria cafuné até você relaxar e não economizaria nos beijos, nos abraços e em todo carinho do mundo.</p>
+    <p>Sei que você chegou cansadinha, então queria que essa cartinha fosse um jeitinho de te lembrar que tem alguém aqui morrendo de vontade de estar ao seu lado e te dar todo esse chamego. Não precisa fazer nada, meu amor. Só descansa e recebe, mesmo de longe, um abraço enorme meu.</p>
+    <p>Eu amo seu jeitinho, amo ter você na minha vida e amo imaginar todos os momentos que ainda vamos viver juntos. Mal posso esperar pela próxima vez em que vou poder te olhar de pertinho, te puxar pra um abraço e encher você de beijo.</p>
+    <p>Até lá, fica com esse carinho em forma de palavras. Você merece ser cuidada, mimada e lembrada todos os dias do quanto é amada.</p>
+    <div class="sign">Um milhão de beijos e abraços.<br>Eu te amo, minha princesa. ❤️</div>
+    <div class="foot">Feito pensando em você, com todo o meu amor.</div>
+  </article>
+  <button class="again" id="again">Voltar ao envelope</button>
+</main>
+<script>
+const env=document.getElementById('envelope'),stage=document.getElementById('stage'),hint=document.getElementById('hint'),letter=document.getElementById('letter'),again=document.getElementById('again');let opened=false;
+function hearts(){for(let i=0;i<17;i++){setTimeout(()=>{let x=document.createElement('span');x.className='heart';x.textContent=['♥','♡','❤'][Math.floor(Math.random()*3)];x.style.left=Math.random()*100+'vw';x.style.fontSize=14+Math.random()*17+'px';x.style.color=['#bd7182','#d58f9d','#b85f75'][Math.floor(Math.random()*3)];document.body.appendChild(x);setTimeout(()=>x.remove(),3600)},i*100)}}
+function open(){if(opened)return;opened=true;env.classList.add('open');hint.textContent='Abrindo um carinho pra você…';setTimeout(()=>{stage.style.display='none';hint.style.display='none';letter.classList.add('show');again.style.display='block';hearts()},1050)}
+env.addEventListener('click',open);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+again.addEventListener('click',()=>{letter.classList.remove('show');again.style.display='none';stage.style.display='grid';hint.style.display='block';hint.textContent='Toque no envelope para abrir';env.classList.remove('open');opened=false;window.scrollTo({top:0,behavior:'smooth'})});
+</script>
+</body>
+</html>
